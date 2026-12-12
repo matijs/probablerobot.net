@@ -20,15 +20,15 @@
   "packageManager": "pnpm@11.29.0+sha512.d913f9b37cd5fe6780052e809774edabb7bdcf69a6e6d9b8fd3b38bc052fa8a7d891b6c201a38fb504a07ffce2e5e8c262ef54fb8f57db62f22d353a30bc8a96",
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@eslint/json": "2.1.1",
+    "@eslint/json": "2.1.2",
     "@prettier/plugin-xml": "3.4.2",
     "@types/node": "24.19.4",
-    "astro": "7.4.13",
+    "astro": "7.4.14",
     "eslint": "10.16.0",
-    "globals": "17.14.0",
-    "knip": "6.49.0",
+    "globals": "17.15.0",
+    "knip": "6.51.1",
     "npm-run-all2": "9.1.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "typescript": "7.0.2"
   },
   "dependencies": {
